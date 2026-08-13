@@ -1,0 +1,9 @@
+google-genai
+faiss-cpu
+pypdf
+langchain
+langchain-text-splitters
+fastapi
+uvicorn
+python-dotenv
+python-multipart
